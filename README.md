@@ -1,19 +1,40 @@
-# React + Vite
+# React Redux Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A task management application developed using React and Redux Toolkit.
 
-Currently, two official plugins are available:
+## Technologies Used
+- React.js
+- Vite
+- JavaScript
+- Redux Toolkit
+- CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Add new tasks
+- Delete existing tasks
+- Manage application state using Redux Toolkit
+- Dynamic UI updates
 
-## React Compiler
+## Concepts Implemented
+- React Hooks
+- Redux Store
+- Redux Slices
+- useSelector
+- useDispatch
+- State Management
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Installation
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+1. Clone this repository.
+2. Install dependencies:
 
-## Expanding the ESLint configuration
+   `npm install`
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. Start development server:
+
+   `npm run dev`
+
+4. Open the local URL in your browser.
+
+## Author
+Jash Aherwal
